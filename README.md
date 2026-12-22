@@ -22,4 +22,4 @@ Agents can use any tool. These are the ones where I can keep up. 😅
 
 ### 📫 Say hi
 
-[contact@mllobo.com](mailto:contact@mllobo.com)
+[contact@mlobo.dev](mailto:contact@mlobo.dev)
