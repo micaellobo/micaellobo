@@ -1,6 +1,6 @@
 # Hi, I'm Micael 👋
 
-**Software engineer** building services mostly with Kotlin, Java and Spring Boot.
+**Software engineer.** I build things, break things and learn something every time. 😄
 
 ### 🤖 Working with AI
 
